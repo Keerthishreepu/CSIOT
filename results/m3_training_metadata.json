@@ -1,0 +1,81 @@
+{
+    "project": "Cloud-Assisted Adaptive Multi-Agent Intrusion Detection for IoT Networks",
+    "dataset": "CICIoT2023",
+    "source_file": "MERGED_CSV.zip",
+    "feature_count": 38,
+    "features": [
+        "Header_Length",
+        "Protocol Type",
+        "Time_To_Live",
+        "Rate",
+        "fin_flag_number",
+        "syn_flag_number",
+        "rst_flag_number",
+        "psh_flag_number",
+        "ack_flag_number",
+        "ece_flag_number",
+        "cwr_flag_number",
+        "ack_count",
+        "syn_count",
+        "fin_count",
+        "rst_count",
+        "HTTP",
+        "HTTPS",
+        "DNS",
+        "Telnet",
+        "SMTP",
+        "SSH",
+        "IRC",
+        "TCP",
+        "UDP",
+        "DHCP",
+        "ARP",
+        "ICMP",
+        "IGMP",
+        "IPv",
+        "LLC",
+        "Tot sum",
+        "Min",
+        "Max",
+        "AVG",
+        "Std",
+        "Tot size",
+        "IAT",
+        "Variance"
+    ],
+    "excluded_features": [
+        "Number",
+        "Label"
+    ],
+    "target": "binary_label",
+    "label_mapping": {
+        "BENIGN": 0,
+        "ALL_OTHER_LABELS": 1
+    },
+    "sampling": {
+        "benign": 500000,
+        "attack": 500000,
+        "total": 1000000
+    },
+    "train_validation_split": {
+        "training": 0.8,
+        "validation": 0.2,
+        "stratified": true
+    },
+    "random_state": 42,
+    "models": [
+        "Random Forest",
+        "Logistic Regression",
+        "Linear SVM"
+    ],
+    "preprocessing": {
+        "infinity_to_nan": true,
+        "median_imputation": true,
+        "median_fit_on_training_only": true,
+        "standard_scaling_lr": true,
+        "standard_scaling_svm": true
+    },
+    "update_dataset_used": false,
+    "final_test_dataset_used": false,
+    "created_at": "2026-09-28T16:04:28.717060"
+}

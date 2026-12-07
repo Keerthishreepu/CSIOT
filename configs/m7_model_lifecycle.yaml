@@ -1,0 +1,25 @@
+validation:
+  primary_metric: f1
+  minimum_f1_improvement: 0.01
+  maximum_allowed_recall_drop: 0.01
+  maximum_allowed_precision_drop: 0.01
+  minimum_candidate_f1: 0.90
+
+deployment:
+  enabled: false
+  create_versioned_artifacts: true
+
+rollback:
+  enabled: true
+
+safety:
+  reject_test_dataset: true
+
+registry:
+  path: "results/m7/registry.json"
+
+history:
+  deployment_path: "results/m7/deployment_history.json"
+  rollback_path: "results/m7/rollback_history.json"
+
+random_state: 42

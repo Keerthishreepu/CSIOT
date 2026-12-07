@@ -1,0 +1,2 @@
+total_inference_time,rows_processed,rows_per_second,samples_per_second,average_time_per_sample,peak_memory_bytes,preprocessing_time,rf_inference_time,lr_inference_time,svm_inference_time,collaboration_decision_time
+130.21526193618774,8999517,69112.6129624516,69112.6129624516,1.446913894781106e-05,526745600,2.5658743381500244,27.86711812019348,4.403207778930664,5.128354072570801,0.05678844451904297

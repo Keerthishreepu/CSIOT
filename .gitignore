@@ -1,0 +1,29 @@
+# Dataset
+data/raw/
+data/interim/
+data/processed/
+
+# Models
+models/**/*.pkl
+models/**/*.joblib
+models/**/*.h5
+models/**/*.pt
+
+# Environment
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs
+.vscode/
+.idea/
+.gemini/
+
+# Results/Logs
+results/logs/*
+results/raw_metrics/*
+!results/logs/.gitkeep
+!results/raw_metrics/.gitkeep

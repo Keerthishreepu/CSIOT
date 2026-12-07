@@ -1,0 +1,14 @@
+[
+    {
+        "reference_data_description": "Sample of 100000 from train.parquet",
+        "update_data_description": "Full update.parquet (9009030 rows)",
+        "drift_detected": false,
+        "performance_degradation_detected": false,
+        "adaptation_triggered": false,
+        "models_retrained": false,
+        "candidate_results": [],
+        "selected_candidate": "NONE",
+        "deployment_status": "NOT_DEPLOYED",
+        "timestamp": "2026-09-30T21:19:00.768585"
+    }
+]

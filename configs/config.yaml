@@ -1,0 +1,30 @@
+seed: 42
+
+data:
+  label_column: "Label"
+  binary_label_column: "binary_label"
+  train_ratio: 0.60
+  update_ratio: 0.20
+  test_ratio: 0.20
+  random_seed: 42
+
+consensus:
+  alpha: 0.60
+  beta: 0.90
+  metric: "f1"
+
+cloud:
+  enabled: true
+  update_trigger_f1: 0.90
+  drift_threshold: 0.10
+  min_update_samples: 5000
+
+agents:
+  - id: "edge_rf"
+    algorithm: "random_forest"
+
+  - id: "edge_svm"
+    algorithm: "svm"
+
+  - id: "edge_lr"
+    algorithm: "logistic_regression"

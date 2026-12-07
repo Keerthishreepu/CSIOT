@@ -1,0 +1,16 @@
+agents:
+  rf:
+    metric: 0.9918012972885862
+    metric_name: f1
+  lr:
+    metric: 0.9879392510598687
+    metric_name: f1
+  svm:
+    metric: 0.987829378513919
+    metric_name: f1
+
+collaboration:
+  alpha: 0.6
+  beta: 0.9
+  metric: f1
+  uncertainty_threshold: 0.1

@@ -1,0 +1,22 @@
+reference:
+  sample_size: 100000
+  random_state: 42
+
+drift:
+  psi_moderate_threshold: 0.10
+  psi_high_threshold: 0.25
+  drift_feature_fraction_threshold: 0.20
+  ks_alpha: 0.05
+
+performance:
+  f1_degradation_threshold: 0.02
+
+adaptation:
+  enabled: true
+  validation_size: 0.20
+  random_state: 42
+  minimum_f1_improvement: 0.01
+  maximum_allowed_recall_drop: 0.01
+
+deployment:
+  enabled: false

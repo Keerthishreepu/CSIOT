@@ -1,0 +1,576 @@
+{
+    "dataset_files": 63,
+    "total_size_bytes": 9300139459,
+    "total_rows": 45019243,
+    "total_columns": 40,
+    "columns": [
+        "Header_Length",
+        "Protocol Type",
+        "Time_To_Live",
+        "Rate",
+        "fin_flag_number",
+        "syn_flag_number",
+        "rst_flag_number",
+        "psh_flag_number",
+        "ack_flag_number",
+        "ece_flag_number",
+        "cwr_flag_number",
+        "ack_count",
+        "syn_count",
+        "fin_count",
+        "rst_count",
+        "HTTP",
+        "HTTPS",
+        "DNS",
+        "Telnet",
+        "SMTP",
+        "SSH",
+        "IRC",
+        "TCP",
+        "UDP",
+        "DHCP",
+        "ARP",
+        "ICMP",
+        "IGMP",
+        "IPv",
+        "LLC",
+        "Tot sum",
+        "Min",
+        "Max",
+        "AVG",
+        "Std",
+        "Tot size",
+        "IAT",
+        "Number",
+        "Variance",
+        "Label"
+    ],
+    "dtypes": {
+        "Header_Length": "float64",
+        "Protocol Type": "int64",
+        "Time_To_Live": "float64",
+        "Rate": "float64",
+        "fin_flag_number": "float64",
+        "syn_flag_number": "float64",
+        "rst_flag_number": "float64",
+        "psh_flag_number": "float64",
+        "ack_flag_number": "float64",
+        "ece_flag_number": "float64",
+        "cwr_flag_number": "float64",
+        "ack_count": "int64",
+        "syn_count": "int64",
+        "fin_count": "int64",
+        "rst_count": "int64",
+        "HTTP": "float64",
+        "HTTPS": "float64",
+        "DNS": "float64",
+        "Telnet": "float64",
+        "SMTP": "float64",
+        "SSH": "float64",
+        "IRC": "float64",
+        "TCP": "float64",
+        "UDP": "float64",
+        "DHCP": "float64",
+        "ARP": "float64",
+        "ICMP": "float64",
+        "IGMP": "float64",
+        "IPv": "float64",
+        "LLC": "float64",
+        "Tot sum": "int64",
+        "Min": "int64",
+        "Max": "int64",
+        "AVG": "float64",
+        "Std": "float64",
+        "Tot size": "float64",
+        "IAT": "float64",
+        "Number": "int64",
+        "Variance": "float64",
+        "Label": "object"
+    },
+    "numerical_columns": [
+        "Header_Length",
+        "Protocol Type",
+        "Time_To_Live",
+        "Rate",
+        "fin_flag_number",
+        "syn_flag_number",
+        "rst_flag_number",
+        "psh_flag_number",
+        "ack_flag_number",
+        "ece_flag_number",
+        "cwr_flag_number",
+        "ack_count",
+        "syn_count",
+        "fin_count",
+        "rst_count",
+        "HTTP",
+        "HTTPS",
+        "DNS",
+        "Telnet",
+        "SMTP",
+        "SSH",
+        "IRC",
+        "TCP",
+        "UDP",
+        "DHCP",
+        "ARP",
+        "ICMP",
+        "IGMP",
+        "IPv",
+        "LLC",
+        "Tot sum",
+        "Min",
+        "Max",
+        "AVG",
+        "Std",
+        "Tot size",
+        "IAT",
+        "Number",
+        "Variance"
+    ],
+    "non_numerical_columns": [
+        "Label"
+    ],
+    "candidate_label_column": "label",
+    "candidate_attack_column": "label",
+    "benign_samples": 1051373,
+    "attack_samples": 43967870,
+    "attack_categories": [
+        "DDOS-ICMP_FLOOD",
+        "DDOS-UDP_FLOOD",
+        "DDOS-TCP_FLOOD",
+        "DDOS-RSTFINFLOOD",
+        "DDOS-PSHACK_FLOOD",
+        "DDOS-SYN_FLOOD",
+        "DDOS-SYNONYMOUSIP_FLOOD",
+        "DOS-UDP_FLOOD",
+        "DOS-TCP_FLOOD",
+        "DOS-SYN_FLOOD",
+        "BENIGN",
+        "MIRAI-GREETH_FLOOD",
+        "MIRAI-UDPPLAIN",
+        "MIRAI-GREIP_FLOOD",
+        "DDOS-ICMP_FRAGMENTATION",
+        "VULNERABILITYSCAN",
+        "MITM-ARPSPOOFING",
+        "DDOS-ACK_FRAGMENTATION",
+        "DDOS-UDP_FRAGMENTATION",
+        "DNS_SPOOFING",
+        "RECON-HOSTDISCOVERY",
+        "RECON-OSSCAN",
+        "RECON-PORTSCAN",
+        "DOS-HTTP_FLOOD",
+        "DDOS-SLOWLORIS",
+        "DDOS-HTTP_FLOOD",
+        "DICTIONARYBRUTEFORCE",
+        "BROWSERHIJACKING",
+        "COMMANDINJECTION",
+        "XSS",
+        "SQLINJECTION",
+        "RECON-PINGSWEEP",
+        "BACKDOOR_MALWARE",
+        "UPLOADING_ATTACK"
+    ],
+    "missing_values": {
+        "Header_Length": 0,
+        "Protocol Type": 0,
+        "Time_To_Live": 0,
+        "Rate": 0,
+        "fin_flag_number": 1,
+        "syn_flag_number": 1,
+        "rst_flag_number": 2,
+        "psh_flag_number": 2,
+        "ack_flag_number": 2,
+        "ece_flag_number": 2,
+        "cwr_flag_number": 2,
+        "ack_count": 2,
+        "syn_count": 2,
+        "fin_count": 2,
+        "rst_count": 2,
+        "HTTP": 2,
+        "HTTPS": 2,
+        "DNS": 3,
+        "Telnet": 3,
+        "SMTP": 3,
+        "SSH": 3,
+        "IRC": 3,
+        "TCP": 4,
+        "UDP": 4,
+        "DHCP": 4,
+        "ARP": 6,
+        "ICMP": 6,
+        "IGMP": 6,
+        "IPv": 7,
+        "LLC": 7,
+        "Tot sum": 7,
+        "Min": 7,
+        "Max": 7,
+        "AVG": 7,
+        "Std": 677,
+        "Tot size": 7,
+        "IAT": 7,
+        "Number": 8,
+        "Variance": 679,
+        "Label": 9
+    },
+    "infinite_values": {
+        "Header_Length": 0,
+        "Protocol Type": 0,
+        "Time_To_Live": 0,
+        "Rate": 991,
+        "fin_flag_number": 0,
+        "syn_flag_number": 0,
+        "rst_flag_number": 0,
+        "psh_flag_number": 0,
+        "ack_flag_number": 0,
+        "ece_flag_number": 0,
+        "cwr_flag_number": 0,
+        "ack_count": 0,
+        "syn_count": 0,
+        "fin_count": 0,
+        "rst_count": 0,
+        "HTTP": 0,
+        "HTTPS": 0,
+        "DNS": 0,
+        "Telnet": 0,
+        "SMTP": 0,
+        "SSH": 0,
+        "IRC": 0,
+        "TCP": 0,
+        "UDP": 0,
+        "DHCP": 0,
+        "ARP": 0,
+        "ICMP": 0,
+        "IGMP": 0,
+        "IPv": 0,
+        "LLC": 0,
+        "Tot sum": 0,
+        "Min": 0,
+        "Max": 0,
+        "AVG": 0,
+        "Std": 0,
+        "Tot size": 0,
+        "IAT": 0,
+        "Number": 0,
+        "Variance": 0,
+        "Label": 0
+    },
+    "constant_columns": [],
+    "file_stats": [
+        {
+            "file_name": "Merged01.csv",
+            "size_bytes": 147115614,
+            "rows": 712311
+        },
+        {
+            "file_name": "Merged02.csv",
+            "size_bytes": 154639360,
+            "rows": 748585
+        },
+        {
+            "file_name": "Merged03.csv",
+            "size_bytes": 144064311,
+            "rows": 697289
+        },
+        {
+            "file_name": "Merged04.csv",
+            "size_bytes": 139782474,
+            "rows": 676620
+        },
+        {
+            "file_name": "Merged05.csv",
+            "size_bytes": 153858577,
+            "rows": 744804
+        },
+        {
+            "file_name": "Merged06.csv",
+            "size_bytes": 148376004,
+            "rows": 718229
+        },
+        {
+            "file_name": "Merged07.csv",
+            "size_bytes": 145078394,
+            "rows": 702212
+        },
+        {
+            "file_name": "Merged08.csv",
+            "size_bytes": 147113201,
+            "rows": 712220
+        },
+        {
+            "file_name": "Merged09.csv",
+            "size_bytes": 140238529,
+            "rows": 678882
+        },
+        {
+            "file_name": "Merged10.csv",
+            "size_bytes": 189279680,
+            "rows": 916190
+        },
+        {
+            "file_name": "Merged11.csv",
+            "size_bytes": 187937973,
+            "rows": 909761
+        },
+        {
+            "file_name": "Merged12.csv",
+            "size_bytes": 185310837,
+            "rows": 896941
+        },
+        {
+            "file_name": "Merged13.csv",
+            "size_bytes": 146677937,
+            "rows": 709937
+        },
+        {
+            "file_name": "Merged14.csv",
+            "size_bytes": 186540311,
+            "rows": 902920
+        },
+        {
+            "file_name": "Merged15.csv",
+            "size_bytes": 148412810,
+            "rows": 718483
+        },
+        {
+            "file_name": "Merged16.csv",
+            "size_bytes": 158106214,
+            "rows": 765369
+        },
+        {
+            "file_name": "Merged17.csv",
+            "size_bytes": 151106632,
+            "rows": 731532
+        },
+        {
+            "file_name": "Merged18.csv",
+            "size_bytes": 147513362,
+            "rows": 714063
+        },
+        {
+            "file_name": "Merged19.csv",
+            "size_bytes": 145027913,
+            "rows": 701978
+        },
+        {
+            "file_name": "Merged20.csv",
+            "size_bytes": 148686193,
+            "rows": 719927
+        },
+        {
+            "file_name": "Merged21.csv",
+            "size_bytes": 143085327,
+            "rows": 692566
+        },
+        {
+            "file_name": "Merged22.csv",
+            "size_bytes": 152731221,
+            "rows": 739382
+        },
+        {
+            "file_name": "Merged23.csv",
+            "size_bytes": 142220251,
+            "rows": 688470
+        },
+        {
+            "file_name": "Merged24.csv",
+            "size_bytes": 153542038,
+            "rows": 743201
+        },
+        {
+            "file_name": "Merged25.csv",
+            "size_bytes": 144688091,
+            "rows": 700455
+        },
+        {
+            "file_name": "Merged26.csv",
+            "size_bytes": 181572383,
+            "rows": 878940
+        },
+        {
+            "file_name": "Merged27.csv",
+            "size_bytes": 148887180,
+            "rows": 720736
+        },
+        {
+            "file_name": "Merged28.csv",
+            "size_bytes": 145934611,
+            "rows": 706379
+        },
+        {
+            "file_name": "Merged29.csv",
+            "size_bytes": 148223435,
+            "rows": 717507
+        },
+        {
+            "file_name": "Merged30.csv",
+            "size_bytes": 143719665,
+            "rows": 695672
+        },
+        {
+            "file_name": "Merged31.csv",
+            "size_bytes": 141004713,
+            "rows": 682595
+        },
+        {
+            "file_name": "Merged32.csv",
+            "size_bytes": 145464744,
+            "rows": 704067
+        },
+        {
+            "file_name": "Merged33.csv",
+            "size_bytes": 163994297,
+            "rows": 793945
+        },
+        {
+            "file_name": "Merged34.csv",
+            "size_bytes": 185731135,
+            "rows": 899094
+        },
+        {
+            "file_name": "Merged35.csv",
+            "size_bytes": 190164566,
+            "rows": 920543
+        },
+        {
+            "file_name": "Merged36.csv",
+            "size_bytes": 153564144,
+            "rows": 743302
+        },
+        {
+            "file_name": "Merged37.csv",
+            "size_bytes": 142332741,
+            "rows": 688865
+        },
+        {
+            "file_name": "Merged38.csv",
+            "size_bytes": 150717367,
+            "rows": 729577
+        },
+        {
+            "file_name": "Merged39.csv",
+            "size_bytes": 139874681,
+            "rows": 677113
+        },
+        {
+            "file_name": "Merged40.csv",
+            "size_bytes": 143915067,
+            "rows": 696694
+        },
+        {
+            "file_name": "Merged41.csv",
+            "size_bytes": 147277898,
+            "rows": 712847
+        },
+        {
+            "file_name": "Merged42.csv",
+            "size_bytes": 180077709,
+            "rows": 871730
+        },
+        {
+            "file_name": "Merged43.csv",
+            "size_bytes": 143017588,
+            "rows": 692217
+        },
+        {
+            "file_name": "Merged44.csv",
+            "size_bytes": 149972599,
+            "rows": 725937
+        },
+        {
+            "file_name": "Merged45.csv",
+            "size_bytes": 139154007,
+            "rows": 673548
+        },
+        {
+            "file_name": "Merged46.csv",
+            "size_bytes": 140142359,
+            "rows": 678328
+        },
+        {
+            "file_name": "Merged47.csv",
+            "size_bytes": 135841629,
+            "rows": 657626
+        },
+        {
+            "file_name": "Merged48.csv",
+            "size_bytes": 135841629,
+            "rows": 657630
+        },
+        {
+            "file_name": "Merged49.csv",
+            "size_bytes": 132769679,
+            "rows": 642736
+        },
+        {
+            "file_name": "Merged50.csv",
+            "size_bytes": 124168219,
+            "rows": 601085
+        },
+        {
+            "file_name": "Merged51.csv",
+            "size_bytes": 44297519,
+            "rows": 214394
+        },
+        {
+            "file_name": "Merged52.csv",
+            "size_bytes": 13578019,
+            "rows": 65724
+        },
+        {
+            "file_name": "Merged53.csv",
+            "size_bytes": 187394155,
+            "rows": 907087
+        },
+        {
+            "file_name": "Merged54.csv",
+            "size_bytes": 150268183,
+            "rows": 727442
+        },
+        {
+            "file_name": "Merged55.csv",
+            "size_bytes": 155909259,
+            "rows": 754784
+        },
+        {
+            "file_name": "Merged56.csv",
+            "size_bytes": 153672571,
+            "rows": 743836
+        },
+        {
+            "file_name": "Merged57.csv",
+            "size_bytes": 178722424,
+            "rows": 865303
+        },
+        {
+            "file_name": "Merged58.csv",
+            "size_bytes": 146595068,
+            "rows": 709636
+        },
+        {
+            "file_name": "Merged59.csv",
+            "size_bytes": 141968337,
+            "rows": 687179
+        },
+        {
+            "file_name": "Merged60.csv",
+            "size_bytes": 142876398,
+            "rows": 691573
+        },
+        {
+            "file_name": "Merged61.csv",
+            "size_bytes": 146983288,
+            "rows": 711577
+        },
+        {
+            "file_name": "Merged62.csv",
+            "size_bytes": 144903857,
+            "rows": 701507
+        },
+        {
+            "file_name": "Merged63.csv",
+            "size_bytes": 88473082,
+            "rows": 428161
+        }
+    ]
+}

@@ -1,0 +1,27 @@
+{
+    "models": {
+        "rf": "models/edge/rf/random_forest_agent.joblib",
+        "lr": "models/edge/lr/logistic_regression_agent.joblib",
+        "svm": "models/edge/svm/svm_agent.joblib",
+        "imputer": "models/preprocessing/m3_median_imputer.joblib"
+    },
+    "features": [
+        "Header_Length", "Protocol Type", "Time_To_Live", "Rate", "fin_flag_number",
+        "syn_flag_number", "rst_flag_number", "psh_flag_number", "ack_flag_number",
+        "ece_flag_number", "cwr_flag_number", "ack_count", "syn_count", "fin_count",
+        "rst_count", "HTTP", "HTTPS", "DNS", "Telnet", "SMTP", "SSH", "IRC", "TCP",
+        "UDP", "DHCP", "ARP", "ICMP", "IGMP", "IPv", "LLC", "Tot sum", "Min", "Max",
+        "AVG", "Std", "Tot size", "IAT", "Variance"
+    ],
+    "metrics": {
+        "rf": 0.9918012972885862,
+        "lr": 0.9879392510598687,
+        "svm": 0.987829378513919
+    },
+    "collaboration": {
+        "alpha": 0.6,
+        "beta": 0.9,
+        "uncertainty_threshold": 0.1
+    },
+    "timestamp": "2026-09-29T18:09:32+05:30"
+}

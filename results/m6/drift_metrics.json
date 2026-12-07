@@ -1,0 +1,8 @@
+{
+    "number_of_features_with_drift": 0,
+    "percentage_of_features_with_drift": 0.0,
+    "mean_psi": 1.4506905312110918e-05,
+    "median_psi": 6.388414144034296e-06,
+    "max_psi": 7.153002177115648e-05,
+    "mean_ks_statistic": 0.001319830539615901
+}

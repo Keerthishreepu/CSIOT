@@ -1,0 +1,24 @@
+{
+    "m7_version": "1.0",
+    "timestamp": "2026-09-30T21:25:42.078939",
+    "models_managed": [
+        "rf",
+        "lr",
+        "svm"
+    ],
+    "baseline_versions": {
+        "rf": "1.0",
+        "lr": "1.0",
+        "svm": "1.0"
+    },
+    "candidate_available": false,
+    "candidate_validated": false,
+    "candidate_deployed": false,
+    "deployment_enabled": false,
+    "rollback_supported": true,
+    "final_test_used": false,
+    "final_test_modified": false,
+    "existing_models_overwritten": false,
+    "registry_created": true,
+    "safety_checks_passed": true
+}
